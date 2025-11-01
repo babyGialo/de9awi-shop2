@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>de9awi — SMOKE & FIRE</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/three@0.167.1/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.167.1/examples/js/webxr/VRButton.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.167.1/examples/js/postprocessing/EffectComposer.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.167.1/examples/js/postprocessing/RenderPass.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.167.1/examples/js/postprocessing/UnrealBloomPass.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+</head>
+<body>
+
+  <div id="3d-container"></div>
+  <div id="vr-button"></div>
+
+  <audio id="boom" src="sounds/boom.mp3" preload="auto"></audio>
+  <audio id="fire" src="sounds/fire.mp3" preload="auto" loop></audio>
+
+  <nav class="nav">
+    <h1 class="logo">de9awi</h1>
+    <button id="enter-vr" class="auth-btn">ENTER VR</button>
+  </nav>
+
+  <section class="hero">
+    <h1 class="ultra-text">SMOKE VAULT</h1>
+    <p>Click → SMOKE + FIRE</p>
+  </section>
+
+  <section class="products">
+    <div class="product" data-name="Redotpay Account" data-price="$50">
+      <img src="redotpay.png" />
+      <h3>Redotpay Account</h3>
+      <div class="price">$50</div>
+      <button class="buy-btn" onclick="buyWithSmoke(this)">BUY</button>
+    </div>
+    <!-- Add others -->
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

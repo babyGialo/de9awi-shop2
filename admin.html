@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head><title>de9awi Admin</title><style>body{font-family:Arial;background:#000;color:#fff;padding:50px;text-align:center;}input,button{margin:10px;padding:10px;width:300px;}</style></head>
+<body>
+  <h1>Admin Login</h1>
+  <input type="password" id="pass" placeholder="Password">
+  <button onclick="login()">Login</button>
+
+  <div id="panel" style="display:none;margin-top:50px;">
+    <h2>Visitors & Payments</h2>
+    <div id="logs"></div>
+  </div>
+
+  <script>
+    const ADMIN_PASS = "Lahcen.31";
+    const WEBHOOK = "https://discord.com/api/webhooks/1434127768655892592/xjmsrqRlz_285aVCv7Gj7bvT1AbPZH7QJafG13EWtLBX-qmPap8sSltWA-KpqMjF8HVp";
+
+    function login() {
+      if (document.getElementById("pass").value === ADMIN_PASS) {
+        document.getElementById("panel").style.display = "block";
+        fetchLogs();
+      } else alert("Wrong password");
+    }
+
+    async function fetchLogs() {
+      // In real use, you'd pull from Discord or DB
+      document.getElementById("logs").innerHTML = "<p>Logs appear in your Discord webhook</p>";
+    }
+  </script>
+</body>
+</html>

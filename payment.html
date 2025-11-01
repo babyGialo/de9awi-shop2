@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PAYMENT — de9awi 3D</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/qrcode.js@1.0.0/lib/qrcode.min.js"></script>
+</head>
+<body>
+  <div id="3d-bg"></div>
+  <audio id="shockwave-sfx" src="sounds/shockwave.mp3"></audio>
+
+  <div class="payment-container">
+    <h1 class="ultra-text">PAYMENT</h1>
+    <div id="item-info"></div>
+
+    <div class="payment-grid">
+      <div class="option" onclick="selectPayment('paypal')"><h3>PayPal</h3></div>
+      <div class="option" onclick="selectPayment('crypto')"><h3>Crypto (TRC20)</h3></div>
+      <div class="option" onclick="selectPayment('virement')"><h3>Virement</h3></div>
+    </div>
+
+    <div id="payment-details" class="hidden">
+      <div id="qr"></div>
+      <p id="info"></p>
+      <button class="copy-btn" onclick="copyInfo()">COPY</button>
+    </div>
+  </div>
+
+  <script src="three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
